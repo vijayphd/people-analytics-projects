@@ -46,9 +46,9 @@ Every notebook is saved with its outputs, so you can read the full analysis on G
 git clone https://github.com/vijayphd/people-analytics-projects.git
 cd people-analytics-projects
 pip install -r requirements.txt
-jupyter lab                          # open any notebook in projects/
-streamlit run app/streamlit_app.py   # the interactive demo
 ```
+
+Then open any notebook in `projects/` with `jupyter lab`, or start the interactive demo with `streamlit run app/streamlit_app.py`.
 
 ## The app
 
