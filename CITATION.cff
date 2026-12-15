@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "People Analytics Projects"
+abstract: "Five end-to-end HR analytics projects in Python (attrition, pay equity, engagement drivers, workforce planning, recruitment funnel) with Colab notebooks and a Streamlit app."
+authors:
+  - name: "Vijayakumar P"
+    website: "https://vijayphd.com"
+license: MIT
+repository-code: "https://github.com/vijayphd/people-analytics-projects"
+url: "https://github.com/vijayphd/people-analytics-projects"
